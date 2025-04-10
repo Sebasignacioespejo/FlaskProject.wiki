@@ -22,6 +22,10 @@ one of our main challenges was the little knowledge of jenkins, terraform and an
 
 the migrations were overlapping causing the previous ones to be lost causing error
 
+### 5. **Output**
+
+endpoint was given with his port, and flask didnt like it :)
+
 ## Technologies Used
 
 ### 1. **AWS EC2 (Elastic Compute Cloud)**
